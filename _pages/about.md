@@ -75,8 +75,8 @@ I am so excited about the interact field between ML and System.
 </div>
 
 
-# 🎓欢迎有意科研实习、攻读硕士/博士的同学和我联系！！！
-本实验室常年招收博士/硕士/本科实习生（尤其是有出国意向的本科生），欢迎感兴趣的同学邮件联系xieminhui@nju.edu.cn，由于联系的人较多，联系之前麻烦请一定先阅读[招生说明](/recruit/)。
+# 🎓欢迎有意攻读硕士/博士的同学和我联系，课题组经费充足、氛围轻松
+本实验室常年招收博士/硕士/本科实习生（尤其是有出国意向的本科生），欢迎感兴趣的同学邮件联系，由于联系的人较多，联系之前麻烦请一定先阅读<a href="/recruit/" style="color: #A90000;">招生说明</a>。
 
 为什么推荐研究系统方向？
 - 有价值：成果可落地于大规模集群，毕业年薪遥遥领先（周围系统方向博士均入选顶薪人才计划）。
@@ -86,12 +86,16 @@ I am so excited about the interact field between ML and System.
 
 <span style="color: #A90000;">
 2027年入学的名额：普博1-2名。
-同时欢迎2028年入学的保研/考研学生联系。
+同时欢迎2028年入学的保研/考研学生联系，欢迎大二-大四本科生加入课题组开展科研工作。
 </span>
-<s>招收2027年入学的保研/考研学生：硕士4名，直博1-2名（已招满）；<br>
-也在南京大学招收2026年已入学硕士若干；</s>
+<s>招收2027年入学的保研/考研学生：学术硕士4名(已招满)，直博1-2名（已招满）,</s>普博1-2名（没招满，速来）；<br>
+<s>也在南京大学招收2026年已入学硕士若干(已招满)；</s>
 <br>
-同时也欢迎大二-大四本科生加入课题组开展科研工作，方式包括但不限于项目、毕业设计等。
+
+<p class="recruit-note">课题组经费充足、氛围轻松，欢迎联系组内同学（学生列表），了解研究方向与组内科研生活。</p>
+
+
+
 
 <span class='anchor' id='-xl'></span>
 
@@ -164,45 +168,22 @@ Department of Computer Science, Nanjing University, Jiangsu, China
 
 ---
 
-
-
-
-<span class='anchor' id='-talks'></span>
-
-# 🏛️ Invited Talks
-- [2025.11] OpenEuler Summit 2025, Beijing
-- [2025.10] Huawei ICT Computing, Xianghu Forum, Hangzhou 
-- [2025.10] ACM Turing Award Celebration Conference China 2025, Shenzhen 
-- [2025.08] Tencent, Vector Storage, Shenzhen
-- [2025.07] Huawei ICT Storage, Resource-Constrained Machine Learning Training, Shanghai
-- [2025.07] CCF Distributed Computing Network Conference, Lanzhou
-- [2025.03] ASPLOS’25, Frugal, Rotterdam, Netherlands
-- [2024.12] OpenHarmony城市论坛，合肥
-- [2024.12] CCF 存储大会，广州
-- [2024.11] Huawei ICT Storage, Chengdu
-- [2023.09] VLDB'23, Persistent memory supported parameter Server
-- [2023.03] ByteDance, LLM training
-- [2022.05] NVIDIA, GPU resident cache
-- [2022.04] EuroSys’22, Fleche - efficient GPU resident embedding cache
-- [2021.12] Huawei Singapore, memory efficient learning system
-- [2020.11] SC’20, Kraken - memory efficient continual learning
-
-
 <span class='anchor' id='-services'></span>
 
 # 👨🏾‍💻 Services
-- IEEE Transactions on Computers (TC), 2025, Reviewer 
-- ACM Transactions on Architecture and Code Optimization (TACO), 2025, Reviewer
-- IEEE Transactions on Computer (TC), 2024, Reviewer
-- FAST, 2024, AEC, Reviewer
+- ATC, 2027, PC
 - EuroSys, 2026, PC
 - EuroSys, 2024,2023,2022, AEC, Reviewer
+- FAST, 2024, AEC, Reviewer
 - SOSP, 2023, AEC, Reviewer
 - OSDI, 2023, 2022, AEC, Reviewer
 - USENIX ATC, 2023, 2022, AEC, Reviewer
 - SIGCOMM, 2022, AEC, Reviewer
 - IEEE Transactions on Parallel and Distributed Systems (TPDS), 2022, Reviewer
 - 中国系统学术协会（ChinaSys）长期志愿者
+- IEEE Transactions on Computers (TC), 2025, Reviewer 
+- ACM Transactions on Architecture and Code Optimization (TACO), 2025, Reviewer
+- IEEE Transactions on Computer (TC), 2024, Reviewer
 
 ***
 
@@ -210,6 +191,8 @@ Department of Computer Science, Nanjing University, Jiangsu, China
 
 # 👨🏼‍🏫 Teaching
 
+* ICS-2, *Renmin University*, Spring 2026
+* ICS-1, *Renmin University*, Fall 2025
 * Academic research methodology, *Renmin University*, Spring 2025
 * Main Computer Literature Course (Computer System Orientation), *Renmin University*, Spring 2025
 * TA, Computer Organization and Architecture, *Tsinghua University*, Spring 2023
@@ -258,7 +241,7 @@ Department of Computer Science, Nanjing University, Jiangsu, China
 
 # 🎖 指导学生获奖
 - 全国大学生计算机系统能力大赛数据库赛道（暨 PolarDB 数据库创新设计赛）全国第二名（指导老师），2026年
-- 截止目前，指导的所有本科毕设均获优秀毕设
+- <span style="color: #A90000;">截止目前，指导的所有本科毕设均获优秀毕设</span>
   - 中国人民大学优秀本科生毕业论文（彭文博），2026年
   - 山东大学本科生优秀毕设（单红旗），2026年
   - 中国人民大学优秀本科生毕业论文（尹佳），2025年

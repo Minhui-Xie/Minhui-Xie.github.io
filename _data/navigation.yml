@@ -15,8 +15,8 @@ main:
   # - title: "学术会议"
   #   url: "/#-xshy"
 
-  - title: "Talks"
-    url: "/#-talks"
+  # - title: "Talks"
+  #   url: "/#-talks"
 
   - title: "Services"
     url: "/#-services"
