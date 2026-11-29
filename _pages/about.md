@@ -33,11 +33,9 @@ I am so excited about the interact field between ML and System.
  <!-- <a href='https://scholar.google.com/citations?user=90KLMlMAAAAJ&hl=en'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=引用"></a> -->
 
 
-<div style="height: 200px;   background-color: #fffbe6;
-  border: 1px solid #f0e6c9;
-  border-radius: 8px; overflow: auto; padding: 3px;">
-  <h2> 🗞 ️News </h2>
-<ul>
+<div class="home-news">
+  <h2 class="home-news__title">🗞️ News</h2>
+  <ul class="home-news__list">
         <li class="no-p-margin">
             November 2026, Our paper GArena (constructing best-performing graph ANNS index) has been accepted to FAST'27.
         </li>
@@ -76,7 +74,7 @@ I am so excited about the interact field between ML and System.
 
 
 # 🎓欢迎有意攻读硕士/博士的同学和我联系，课题组经费充足、氛围轻松
-本实验室常年招收博士/硕士/本科实习生（尤其是有出国意向的本科生），欢迎感兴趣的同学邮件联系，由于联系的人较多，联系之前麻烦请一定先阅读<a href="/recruit/" style="color: #A90000;">招生说明</a>。
+本实验室常年招收博士/硕士/本科实习生（尤其是有出国意向的本科生），欢迎邮件联系，由于联系的人较多，联系之前麻烦请一定先阅读<a href="/recruit/" class="home-recruit__link">招生说明</a>。
 
 为什么推荐研究系统方向？
 - 有价值：成果可落地于大规模集群，毕业年薪遥遥领先（周围系统方向博士均入选顶薪人才计划）。
@@ -84,18 +82,30 @@ I am so excited about the interact field between ML and System.
 - 有挑战：系统研究是计算机科学的“深水区”，没有经过训练的人搞不了。
 - “铁”饭碗：应用层（LLM、Agent、向量）和硬件层（GPU新特性、奇怪的新硬件）双向驱动系统软件的创新，永远有事情做。
 
-<span style="color: #A90000;">
-2027年入学的名额：普博1-2名。
-同时欢迎2028年入学的保研/考研学生联系，欢迎大二-大四本科生加入课题组开展科研工作。
-</span>
-<s>招收2027年入学的保研/考研学生：学术硕士4名(已招满)，直博1-2名（已招满）,</s>普博1-2名（没招满，速来）；<br>
-<s>也在南京大学招收2026年已入学硕士若干(已招满)；</s>
-<br>
+<div class="home-recruit-plan">
+  <ul class="home-recruit-plan__list">
+    <li><span class="home-recruit-accent">2027年入学的名额：普博1-2名（没招满，速来）</span>；<s>招收2027年入学的保研/考研学生：学术硕士4名(已招满)，直博1-2名（已招满）</s></li>
+    <li><span class="home-recruit-accent">同时欢迎2028年入学的保研/考研学生联系，欢迎大二-大四本科生加入课题组开展科研工作。</span></li>
+    <li><s>也在南京大学招收2026年已入学硕士若干(已招满)；</s></li>
+  </ul>
+</div>
 
 <p class="recruit-note">课题组经费充足、氛围轻松，欢迎联系组内同学（学生列表），了解研究方向与组内科研生活。</p>
 
-
-
+<div class="lab-photos" id="lab-photos" tabindex="0" aria-roledescription="carousel" aria-label="课题组照片轮播">
+  <div class="lab-photos__frame">
+    <div class="lab-photos__slides">
+      <div class="lab-photos__slide is-active">
+        <img class="lab-photos__bg" alt="" aria-hidden="true" src="/out/24-VLDB.jpg">
+        <img class="lab-photos__img" alt="课题组照片 1" src="/out/24-VLDB.jpg">
+      </div>
+    </div>
+    <span class="lab-photos__counter" aria-live="off">1 / 11</span>
+    <button type="button" class="lab-photos__btn lab-photos__btn--prev" aria-label="上一张">‹</button>
+    <button type="button" class="lab-photos__btn lab-photos__btn--next" aria-label="下一张">›</button>
+  </div>
+  <div class="lab-photos__dots" role="tablist" aria-label="选择照片"></div>
+</div>
 
 <span class='anchor' id='-xl'></span>
 
@@ -246,6 +256,302 @@ Department of Computer Science, Nanjing University, Jiangsu, China
   - 山东大学本科生优秀毕设（单红旗），2026年
   - 中国人民大学优秀本科生毕业论文（尹佳），2025年
 
+
+<style>
+  /* Homepage News box */
+  .home-news {
+    height: 210px;
+    background-color: #fffbe6;
+    border: 1px solid #efe3bf;
+    border-left: 4px solid #A90000;
+    border-radius: 10px;
+    overflow: auto;
+    padding: 10px 16px;
+    margin: 0.8em 0 1em;
+  }
+  .home-news__title {
+    margin: 0 0 6px !important;
+    font-size: 1.15em;
+    color: #2f2a24;
+  }
+  .home-news__list {
+    margin: 0;
+    padding-left: 1.25em;
+  }
+  .home-news__list li {
+    margin: 0.25em 0;
+    line-height: 1.5;
+  }
+
+  /* Homepage Recruitment section */
+  .home-recruit__link {
+    color: #A90000 !important;
+    font-weight: 600;
+  }
+  .home-recruit-plan {
+    background: #fffbe6;
+    border: 1px solid #efe3bf;
+    border-left: 4px solid #A90000;
+    border-radius: 8px;
+    padding: 8px 14px;
+    margin: 0.55em 0 0.5em;
+    line-height: 1.5;
+  }
+  .home-recruit-plan__list {
+    margin: 0;
+    padding-left: 1.25em;
+  }
+  .home-recruit-plan__list li {
+    margin: 0.18em 0;
+  }
+  .home-recruit-accent {
+    color: #A90000;
+    font-weight: 600;
+  }
+  .recruit-note {
+    color: #5c636a;
+    margin: 0.35em 0 0.55em !important;
+    line-height: 1.5;
+  }
+
+  /* Lab photo carousel */
+  .lab-photos {
+    width: 100%;
+    margin: 0.45em 0 1em;
+    outline: none;
+  }
+  .lab-photos__frame {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    background: #f5f1e8;
+    border: 1px solid #e4dccd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(34, 28, 20, 0.08);
+  }
+  .lab-photos__slides {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+  .lab-photos__slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+  }
+  .lab-photos__slide.is-active {
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+  }
+  .lab-photos__bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    filter: blur(22px) saturate(1.05);
+    transform: scale(1.12);
+    opacity: 0.3;
+  }
+  .lab-photos__img {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: contain;
+  }
+  .lab-photos__counter {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 3;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: rgba(24, 22, 20, 0.56);
+    color: #fff;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    backdrop-filter: blur(4px);
+  }
+  .lab-photos__btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    color: #A90000;
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
+    transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
+  }
+  .lab-photos__btn:hover {
+    background: #A90000;
+    color: #fff;
+    border-color: #A90000;
+    transform: translateY(-50%) scale(1.06);
+  }
+  .lab-photos__btn--prev { left: 12px; }
+  .lab-photos__btn--next { right: 12px; }
+  .lab-photos__dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 8px;
+  }
+  .lab-photos__dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: #d5cec0;
+    cursor: pointer;
+    transition: width 0.2s ease, background 0.2s ease;
+  }
+  .lab-photos__dot:hover {
+    background: #b99999;
+  }
+  .lab-photos__dot.is-active {
+    width: 22px;
+    background: #A90000;
+  }
+
+  @media (max-width: 900px) {
+    .lab-photos__frame {
+      height: 310px;
+    }
+  }
+  @media (max-width: 680px) {
+    .lab-photos__frame {
+      height: 240px;
+    }
+    .lab-photos__btn {
+      width: 32px;
+      height: 32px;
+      font-size: 20px;
+      line-height: 28px;
+    }
+  }
+</style>
+
+<script>
+(function () {
+  var root = document.getElementById("lab-photos");
+  if (!root) return;
+  var photos = [
+    "/out/24-VLDB.jpg",
+    "/out/24-%E5%AD%98%E5%82%A8%E5%A4%A7%E4%BC%9A.jpg",
+    "/out/25.jpg",
+    "/out/bd4df285ee0fe56447cc8baf88ad069e.jpg",
+    "/out/26-ATC-1.jpg",
+    "/out/26-ATC-2.jpg",
+    "/out/26-ATC-3.jpg",
+    "/out/26-ATC-4.jpg",
+    "/out/26-ATC-5.jpg",
+    "/out/26-ATC-6.jpg",
+    "/out/dee1e606e0c6a61346fec1c35f32240a.jpg"
+  ];
+  var slidesWrap = root.querySelector(".lab-photos__slides");
+  var dots = root.querySelector(".lab-photos__dots");
+  var counter = root.querySelector(".lab-photos__counter");
+  var index = 0;
+  var timer = null;
+  var slides = [slidesWrap.querySelector(".lab-photos__slide")];
+
+  for (var i = 1; i < photos.length; i++) {
+    var slide = document.createElement("div");
+    slide.className = "lab-photos__slide";
+
+    var bg = document.createElement("img");
+    bg.className = "lab-photos__bg";
+    bg.alt = "";
+    bg.setAttribute("aria-hidden", "true");
+    bg.decoding = "async";
+    bg.src = photos[i];
+
+    var fg = document.createElement("img");
+    fg.className = "lab-photos__img";
+    fg.alt = "课题组照片 " + (i + 1);
+    fg.decoding = "async";
+    fg.src = photos[i];
+
+    slide.appendChild(bg);
+    slide.appendChild(fg);
+    slidesWrap.appendChild(slide);
+    slides.push(slide);
+  }
+
+  function show(next) {
+    index = (next + photos.length) % photos.length;
+    for (var s = 0; s < slides.length; s++) {
+      slides[s].classList.toggle("is-active", s === index);
+    }
+    if (counter) {
+      counter.textContent = (index + 1) + " / " + photos.length;
+    }
+    var buttons = dots.querySelectorAll(".lab-photos__dot");
+    for (var j = 0; j < buttons.length; j++) {
+      buttons[j].classList.toggle("is-active", j === index);
+      buttons[j].setAttribute("aria-selected", j === index ? "true" : "false");
+    }
+  }
+
+  function play() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    stop();
+    timer = window.setInterval(function () { show(index + 1); }, 1000);
+  }
+
+  function stop() {
+    if (timer) window.clearInterval(timer);
+    timer = null;
+  }
+
+  photos.forEach(function (_, idx) {
+    var dot = document.createElement("button");
+    dot.type = "button";
+    dot.className = "lab-photos__dot" + (idx === 0 ? " is-active" : "");
+    dot.setAttribute("role", "tab");
+    dot.setAttribute("aria-selected", idx === 0 ? "true" : "false");
+    dot.setAttribute("aria-label", "第 " + (idx + 1) + " 张");
+    dot.addEventListener("click", function () { show(idx); play(); });
+    dots.appendChild(dot);
+  });
+
+  root.querySelector(".lab-photos__btn--prev").addEventListener("click", function () { show(index - 1); play(); });
+  root.querySelector(".lab-photos__btn--next").addEventListener("click", function () { show(index + 1); play(); });
+  root.addEventListener("mouseenter", stop);
+  root.addEventListener("mouseleave", play);
+  root.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowLeft") { show(index - 1); play(); }
+    else if (e.key === "ArrowRight") { show(index + 1); play(); }
+  });
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) stop();
+    else play();
+  });
+
+  show(0);
+  play();
+})();
+</script>
 
 <script src="{{ site.url }}{{ site.baseurl }}/assets/js/button.js"></script>
 
