@@ -449,6 +449,7 @@ author_profile: true
   var root = document.getElementById("lab-photos");
   if (!root) return;
   var photos = [
+    "/out/25-hefei.jpg",
     "/out/24-VLDB.jpg",
     "/out/24-%E5%AD%98%E5%82%A8%E5%A4%A7%E4%BC%9A.jpg",
     "/out/25.jpg",

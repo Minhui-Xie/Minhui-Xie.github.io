@@ -460,6 +460,7 @@ Department of Computer Science, Nanjing University, Jiangsu, China
     "/out/24-%E5%AD%98%E5%82%A8%E5%A4%A7%E4%BC%9A.jpg",
     "/out/25.jpg",
     "/out/bd4df285ee0fe56447cc8baf88ad069e.jpg",
+    "/out/25-hefei.jpg",
     "/out/26-ATC-1.jpg",
     "/out/26-ATC-2.jpg",
     "/out/26-ATC-3.jpg",
