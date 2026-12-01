@@ -37,9 +37,6 @@ I am so excited about the interact field between ML and System.
   <h2 class="home-news__title">🗞️ News</h2>
   <ul class="home-news__list">
         <li class="no-p-margin">
-            November 2026, Our paper GArena (constructing best-performing graph ANNS index) has been accepted to FAST'27.
-        </li>
-        <li class="no-p-margin">
             October 2026, Our paper Colossus (an in-memory storage system tailored for lifelong user behavior sequences) has been accepted to VLDB'27.
         </li>
         <li class="no-p-margin">
