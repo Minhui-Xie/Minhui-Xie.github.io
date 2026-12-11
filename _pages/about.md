@@ -37,6 +37,9 @@ I am so excited about the interact field between ML and System.
   <h2 class="home-news__title">🗞️ News</h2>
   <ul class="home-news__list">
         <li class="no-p-margin">
+            December 10, 2026, Our papers GCORO (the missing coroutine abstraction for efficient GPU-initiated I/O) and GArena (constructing best-performing graph ANNS index) have been accepted to FAST'27.
+        </li>
+        <li class="no-p-margin">
             October 2026, Our paper Colossus (an in-memory storage system tailored for lifelong user behavior sequences) has been accepted to VLDB'27.
         </li>
         <li class="no-p-margin">

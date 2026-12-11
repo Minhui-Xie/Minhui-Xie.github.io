@@ -1,21 +1,40 @@
-# - title: "Constructing Best-Performing Graph ANNS Index with GArena"
-#   authors:
-#     - author: Puqing Wu
-#     - author: Minhui Xie
-#     - author: Hao Guo
-#     - author: Jie Yin
-#     - author: Sen Yang
-#     - author: Youyou Lu
-#     - author: Yunpeng Chai
-#   pubname: The 25th USENIX Conference on File and Storage Technologies
-#   pubnamebrief: FAST'27
-#   year: 2027
-#   link: 
-#   slide: 
-#   code: 
-#   type: conference
-#   highlight: 1
-#   ccf: CCF-A
+- title: "GCORO: The Missing Coroutine Abstraction for Efficient GPU-Initiated I/O"
+  authors:
+    - author: Yiheng Tong
+    - author: Minhui Xie
+    - author: Yunxiao Ning
+    - author: Wenbo Peng
+    - author: Yang Tian
+    - author: Tao Wang
+    - author: Yunpeng Chai
+  pubname: The 25th USENIX Conference on File and Storage Technologies
+  pubnamebrief: FAST'27
+  year: 2027
+  link: 
+  slide: 
+  code: 
+  type: conference
+  highlight: 1
+  ccf: CCF-A
+
+- title: "Constructing Best-Performing Graph ANNS Index with GArena"
+  authors:
+    - author: Puqing Wu
+    - author: Minhui Xie
+    - author: Hao Guo
+    - author: Jie Yin
+    - author: Sen Yang
+    - author: Youyou Lu
+    - author: Yunpeng Chai
+  pubname: The 25th USENIX Conference on File and Storage Technologies
+  pubnamebrief: FAST'27
+  year: 2027
+  link: 
+  slide: 
+  code: 
+  type: conference
+  highlight: 1
+  ccf: CCF-A
 
 - title: "Colossus: An In-Memory Storage System Tailored for Lifelong User Behavior Sequences"
   authors:
