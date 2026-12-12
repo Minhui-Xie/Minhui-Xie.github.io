@@ -74,6 +74,28 @@
   highlight: 1
   ccf: CCF-A
 
+- title: "Taming Wide Beams: Request-Adaptive Inference for Generative Recommendation"
+  authors:
+    - author: Enrui Zhao
+    - author: Minhui Xie
+    - author: Yunfeng Zhao
+    - author: Puqing Wu
+    - author: Yaxin Ma
+    - author: Hongqi Shan
+    - author: Yu Kong
+    - author: Liang Zeng
+    - author: Jiaqiang Liu
+    - author: Xiao Liang
+    - author: Yunpeng Chai
+  pubname: The 1st Workshop on Frontier Recommender Systems, co-located with ACM SIGOPS ATC
+  pubnamebrief: FRecSys'26
+  year: 2026
+  link: https://dl.acm.org/doi/10.1145/3860904.3860911
+  slide: 
+  code: 
+  type: workshop
+  highlight: 1
+
 - title: "Efficient GPU Multitasking with Morphable Kernels"
   authors:
     - author: Tingxu Ren
